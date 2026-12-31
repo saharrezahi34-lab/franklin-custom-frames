@@ -1,4 +1,4 @@
-
+﻿
 import './styles.css';
 
 import { calculateFrameSize, formatInches } from './calculations/frameCalculations.js';
@@ -27,16 +27,16 @@ const header = () => `
     <span class="brand-corner"></span>
     <span>
       <strong>Franklin Custom Frames</strong>
-      <small>LOUISVILLE · SINCE 1984</small>
+      <small>LOUISVILLE Â· SINCE 1984</small>
     </span>
   </a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">☰</button>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">â˜°</button>
   <nav id="main-nav" class="main-nav">
     ${nav.map(([name, url, id]) =>
       `<a href="${url}" ${page === id ? 'aria-current="page"' : ''}>${name}</a>`
     ).join('')}
     <span class="header-status" id="header-status">Shop hours</span>
-    <a class="nav-cta" href="designer.html">Design your frame ↗</a>
+    <a class="nav-cta" href="designer.html">Design your frame â†—</a>
   </nav>
 </header>`;
 
@@ -48,7 +48,7 @@ const footer = () => `
         <span class="brand-corner"></span>
         <span>
           <strong>Franklin Custom Frames</strong>
-          <small>LOUISVILLE · SINCE 1984</small>
+          <small>LOUISVILLE Â· SINCE 1984</small>
         </span>
       </a>
       <p>Thoughtful framing for the things worth keeping.</p>
@@ -67,7 +67,7 @@ const footer = () => `
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span id="year"></span> Franklin Custom Frames · Louisville, Kentucky</span>
+    <span>Â© <span id="year"></span> Franklin Custom Frames Â· Louisville, Kentucky</span>
     <span>Concept design prepared by Pooya Ai Agency. Not the official Franklin Custom Frames website.</span>
   </div>
 </footer>`;
@@ -76,16 +76,16 @@ const pages = {
   home: () => `
 <section class="hero">
   <div class="hero-copy">
-    <span class="eyebrow light">LOUISVILLE, KENTUCKY · FAMILY-OWNED SINCE 1984</span>
+    <span class="eyebrow light">LOUISVILLE, KENTUCKY Â· FAMILY-OWNED SINCE 1984</span>
     <h1>Give the things you love <em>a place to belong.</em></h1>
     <p>Custom framing, thoughtful details and personal service. Work directly with Frank and Kathy to find the right frame for what matters to you.</p>
     <div class="hero-actions">
-      <a class="button button-gold" href="designer.html">Explore the frame designer ↗</a>
+      <a class="button button-gold" href="designer.html">Explore the frame designer â†—</a>
       <a class="text-link light-link" href="services.html">Discover what we frame</a>
     </div>
     <div class="hero-note">
       <span class="status-dot"></span>
-      <span id="open-status">Checking shop hours…</span>
+      <span id="open-status">Checking shop hoursâ€¦</span>
     </div>
   </div>
   <div class="hero-art">
@@ -94,7 +94,7 @@ const pages = {
     <div class="hero-art-caption">THE ART OF KEEPING<br><b>WHAT MATTERS.</b></div>
     <span class="hero-art-index">A QUIETER KIND OF BEAUTY</span>
   </div>
-  <div class="hero-index">01 — MADE TO MEAN MORE</div>
+  <div class="hero-index">01 â€” MADE TO MEAN MORE</div>
 </section>
 
 <section class="section-pad intro-section">
@@ -104,7 +104,7 @@ const pages = {
     <div>
       <p class="lead">A family keepsake. A favorite print. A piece of history. The right frame helps tell its story.</p>
       <p>Since 1984, Franklin Custom Frames has helped Louisville customers find thoughtful ways to preserve and display the things they treasure. With more than 1,000 frame samples in the shop, there is room to find a look that feels just right.</p>
-      <a class="under-link" href="visit.html">Meet us and plan a visit →</a>
+      <a class="under-link" href="visit.html">Meet us and plan a visit â†’</a>
     </div>
   </div>
 </section>
@@ -113,17 +113,17 @@ const pages = {
   <div class="editorial-copy">
     <span class="eyebrow">THE FINISH MATTERS</span>
     <h2>Let the details <em>tell the story.</em></h2>
-    <p>From a clean gallery wall to an ornate profile, the right frame gives artwork a thoughtful setting. Explore these visual references as inspiration—not as photographs of Franklin customer projects.</p>
-    <a class="under-link" href="designer.html">Explore frame combinations →</a>
+    <p>From a clean gallery wall to an ornate profile, the right frame gives artwork a thoughtful setting. Explore these visual references as inspirationâ€”not as photographs of Franklin customer projects.</p>
+    <a class="under-link" href="designer.html">Explore frame combinations â†’</a>
   </div>
   <div class="editorial-images">
     <figure>
       <img src="./assets/images/framed-art-living-room.webp" alt="Framed artwork displayed above a fireplace in a refined living room">
-      <figcaption>ART IN THE HOME · INSPIRATION</figcaption>
+      <figcaption>ART IN THE HOME Â· INSPIRATION</figcaption>
     </figure>
     <figure>
       <img src="./assets/images/portrait-gallery-display.webp" alt="A gallery wall with portraits in decorative frames">
-      <figcaption>FRAME DETAILS · INSPIRATION</figcaption>
+      <figcaption>FRAME DETAILS Â· INSPIRATION</figcaption>
     </figure>
   </div>
 </section>
@@ -160,7 +160,7 @@ const pages = {
   <span class="eyebrow">YOUR IDEA, YOUR FRAME</span>
   <h2>Ready to see the <em>possibilities?</em></h2>
   <p>Start exploring frame combinations, then bring your piece to the shop for personal guidance.</p>
-  <a class="button button-dark" href="designer.html">Open the frame designer ↗</a>
+  <a class="button button-dark" href="designer.html">Open the frame designer â†—</a>
 </section>`,
 
   designer: () => `
@@ -187,7 +187,7 @@ const pages = {
       Upload your picture
       <input type="file" id="photo-upload" accept="image/jpeg,image/png,image/webp">
     </label>
-    <p class="privacy-note">Your photo stays on your device. JPG, PNG or WebP · up to 15 MB.</p>
+    <p class="privacy-note">Your photo stays on your device. JPG, PNG or WebP Â· up to 15 MB.</p>
 
     <div class="control-pair">
       <label>Picture width (in)<input id="photo-width" type="number" min="4" max="40" step=".25" value="16"></label>
@@ -197,7 +197,7 @@ const pages = {
     <div class="quick-sizes">
       <span>Quick sizes</span>
       ${['8x10', '11x14', '16x20', '24x36'].map(size =>
-        `<button data-size="${size}">${size.replace('x', ' × ')}</button>`
+        `<button data-size="${size}">${size.replace('x', ' Ã— ')}</button>`
       ).join('')}
     </div>
 
@@ -243,18 +243,18 @@ const pages = {
     <div class="preview-label"><span>LIVE PREVIEW</span><span>EXAMPLE ONLY</span></div>
     <div class="canvas-wrap">
       <canvas id="frame-canvas" aria-label="Live frame preview. Use arrow keys to reposition your uploaded photo." tabindex="0"></canvas>
-      <p class="canvas-hint">Drag your photo to adjust the crop · Arrow keys also work</p>
+      <p class="canvas-hint">Drag your photo to adjust the crop Â· Arrow keys also work</p>
     </div>
 
     <div class="measurement-card">
       <h3>Your design</h3>
-      <p id="measurement-summary">16 × 20 in picture · Single mat · Classic walnut frame</p>
+      <p id="measurement-summary">16 Ã— 20 in picture Â· Single mat Â· Classic walnut frame</p>
       <div class="measurement-grid">
-        <div><span>Glass size</span><strong id="glass-size">21 × 25 in</strong></div>
-        <div><span>Outside size</span><strong id="outside-size">23 1/2 × 27 1/2 in</strong></div>
+        <div><span>Glass size</span><strong id="glass-size">21 Ã— 25 in</strong></div>
+        <div><span>Outside size</span><strong id="outside-size">23 1/2 Ã— 27 1/2 in</strong></div>
         <div><span>Frame wood length</span><strong id="wood-length">102 in</strong></div>
       </div>
-      <small>Example only – the shop will measure your picture.</small>
+      <small>Example only â€“ the shop will measure your picture.</small>
     </div>
 
     <p class="sample-disclaimer">Example frames. Over 1,000 real samples are waiting in the shop.</p>
@@ -276,9 +276,9 @@ const pages = {
 <section class="section-pad saved-section">
   <div class="section-heading">
     <div><span class="eyebrow">YOUR COLLECTION</span><h2>Ideas worth <em>returning to.</em></h2></div>
-    <a class="button button-dark" href="designer.html">Create a design ↗</a>
+    <a class="button button-dark" href="designer.html">Create a design â†—</a>
   </div>
-  <div id="saved-designs" class="saved-grid"><p>Loading your saved designs…</p></div>
+  <div id="saved-designs" class="saved-grid"><p>Loading your saved designsâ€¦</p></div>
 </section>`,
 
   services: () => `
@@ -290,12 +290,12 @@ const pages = {
 
 <section class="section-pad services-section">
   <div class="service-grid">
-    <article><span class="service-number">01</span><div class="service-art"><img src="./assets/images/gallery-wall-prints.webp" alt="A carefully arranged gallery wall of framed prints"><span>INSPIRATION · NOT CLIENT WORK</span></div><h3>Prints & posters</h3><p>Give favorite prints, posters and works on paper a considered finish.</p></article>
-    <article><span class="service-number">02</span><div class="service-art"><img src="./assets/images/fine-art-gallery-wall.webp" alt="Paintings displayed in a fine-art gallery"><span>INSPIRATION · NOT CLIENT WORK</span></div><h3>Oil paintings</h3><p>Frame paintings with materials and details selected for the piece.</p></article>
-    <article><span class="service-number">03</span><div class="service-art"><img src="./assets/images/framed-heirloom-embroidery.webp" alt="Decorative needlework preserved in a wooden frame"><span>INSPIRATION · NOT CLIENT WORK</span></div><h3>Family heirlooms</h3><p>Preserve treasured photographs, documents and keepsakes.</p></article>
-    <article><span class="service-number">04</span><div class="service-art"><img src="./assets/images/medal-shadowbox-inspiration.webp" alt="Military medals arranged in a framed shadow box"><span>INSPIRATION · NOT CLIENT WORK</span></div><h3>Shadow boxes</h3><p>Display baby clothes, military and police medals, and sports memorabilia.</p></article>
-    <article><span class="service-number">05</span><div class="service-art"><img src="./assets/images/framing-workshop-inspiration.webp" alt="A craftsperson carefully preparing a custom frame in a workshop"><span>WORKSHOP INSPIRATION · NOT FRANKLIN</span></div><h3>Unusual projects</h3><p>Distinctive past project types include car axles and helicopter props.</p></article>
-    <article><span class="service-number">06</span><div class="service-art"><img src="./assets/images/ornate-gold-frame-detail.webp" alt="Close detail of an ornate gold decorative frame"><span>FRAME DETAIL · INSPIRATION</span></div><h3>Mirrors</h3><p>Custom mirror framing for personal and commercial accounts.</p></article>
+    <article><span class="service-number">01</span><div class="service-art"><img src="./assets/images/gallery-wall-prints.webp" alt="A carefully arranged gallery wall of framed prints"><span>INSPIRATION Â· NOT CLIENT WORK</span></div><h3>Prints & posters</h3><p>Give favorite prints, posters and works on paper a considered finish.</p></article>
+    <article><span class="service-number">02</span><div class="service-art"><img src="./assets/images/fine-art-gallery-wall.webp" alt="Paintings displayed in a fine-art gallery"><span>INSPIRATION Â· NOT CLIENT WORK</span></div><h3>Oil paintings</h3><p>Frame paintings with materials and details selected for the piece.</p></article>
+    <article><span class="service-number">03</span><div class="service-art"><img src="./assets/images/framed-heirloom-embroidery.webp" alt="Decorative needlework preserved in a wooden frame"><span>INSPIRATION Â· NOT CLIENT WORK</span></div><h3>Family heirlooms</h3><p>Preserve treasured photographs, documents and keepsakes.</p></article>
+    <article><span class="service-number">04</span><div class="service-art"><img src="./assets/images/medal-shadowbox-inspiration.webp" alt="Military medals arranged in a framed shadow box"><span>INSPIRATION Â· NOT CLIENT WORK</span></div><h3>Shadow boxes</h3><p>Display baby clothes, military and police medals, and sports memorabilia.</p></article>
+    <article><span class="service-number">05</span><div class="service-art"><img src="./assets/images/framing-workshop-inspiration.webp" alt="A craftsperson carefully preparing a custom frame in a workshop"><span>WORKSHOP INSPIRATION Â· NOT FRANKLIN</span></div><h3>Unusual projects</h3><p>Distinctive past project types include car axles and helicopter props.</p></article>
+    <article><span class="service-number">06</span><div class="service-art"><img src="./assets/images/ornate-gold-frame-detail.webp" alt="Close detail of an ornate gold decorative frame"><span>FRAME DETAIL Â· INSPIRATION</span></div><h3>Mirrors</h3><p>Custom mirror framing for personal and commercial accounts.</p></article>
   </div>
 
   <div class="service-list">
@@ -312,13 +312,13 @@ const pages = {
   <div class="review-note">
     <span class="eyebrow">CUSTOMER STORIES</span>
     <div class="review-cards">
-      <article>[Real customer review – confirm with client]</article>
-      <article>[Real customer review – confirm with client]</article>
-      <article>[Real customer review – confirm with client]</article>
+      <article>[Real customer review â€“ confirm with client]</article>
+      <article>[Real customer review â€“ confirm with client]</article>
+      <article>[Real customer review â€“ confirm with client]</article>
     </div>
   </div>
 
-  <p class="photo-disclaimer">All photographs on this page are illustrative references only. They are not Franklin Custom Frames projects, customer work or photographs of the shop. Finished-work photography: [Photo of finished work – ask client].</p>
+  <p class="photo-disclaimer">All photographs on this page are illustrative references only. They are not Franklin Custom Frames projects, customer work or photographs of the shop. Finished-work photography: [Photo of finished work â€“ ask client].</p>
 </section>`,
 
   visit: () => `
@@ -333,7 +333,7 @@ const pages = {
   <div>
     <p class="lead">Franklin Custom Frames was established in 1984 and is one of Louisville's oldest family-owned custom frame shops.</p>
     <p>Customers work directly with owners Frank and Kathy. Visit the shop to explore more than 1,000 frame samples and discuss framing for artwork, keepsakes and special objects.</p>
-    <div class="client-photo-placeholder">[Photo of Frank and Kathy – ask client]</div>
+    <div class="client-photo-placeholder">[Photo of Frank and Kathy â€“ ask client]</div>
   </div>
 </section>
 
@@ -343,7 +343,7 @@ const pages = {
     <h2>We'd love to <em>see you.</em></h2>
     <p>2232 Bardstown Road<br>Louisville, KY 40205</p>
     <a class="phone-link" href="tel:+15024540123">(502) 454-0123</a>
-    <a class="button button-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Get directions ↗</a>
+    <a class="button button-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Get directions â†—</a>
   </div>
 
   <div class="hours-panel">
@@ -353,7 +353,7 @@ const pages = {
       ${SHOP_HOURS.map(([day, start, end]) => `
         <div data-day="${day}">
           <span>${day}</span>
-          <strong>${start === null ? 'Closed' : start === 600 && end === 1050 ? '10:00 am – 5:30 pm' : start === 600 && end === 900 ? '10:00 am – 3:00 pm' : '10:00 am – 2:00 pm'}</strong>
+          <strong>${start === null ? 'Closed' : start === 600 && end === 1050 ? '10:00 am â€“ 5:30 pm' : start === 600 && end === 900 ? '10:00 am â€“ 3:00 pm' : '10:00 am â€“ 2:00 pm'}</strong>
         </div>
       `).join('')}
     </div>
@@ -367,7 +367,7 @@ const pages = {
     <span class="eyebrow">FIND YOUR WAY</span>
     <h2>Visit us on <em>Bardstown Road.</em></h2>
     <p>2232 Bardstown Road, Louisville, KY 40205</p>
-    <a class="under-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Open directions in Google Maps ↗</a>
+    <a class="under-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Open directions in Google Maps â†—</a>
   </div>
   <div class="map-panel">
     <iframe title="Map showing 2232 Bardstown Road, Louisville, Kentucky" loading="lazy" src="https://www.google.com/maps?q=2232+Bardstown+Road+Louisville+KY+40205&output=embed"></iframe>
@@ -490,13 +490,13 @@ function draw() {
     drawFrame(canvas, state);
 
     document.querySelector('#measurement-summary').textContent =
-      `${state.width} × ${state.height} in picture · ${state.mat === 'none' ? 'No mat' : state.mat + ' mat'} · ${frame.name}`;
+      `${state.width} Ã— ${state.height} in picture Â· ${state.mat === 'none' ? 'No mat' : state.mat + ' mat'} Â· ${frame.name}`;
 
     document.querySelector('#glass-size').textContent =
-      `${formatInches(calc.glassWidth)} × ${formatInches(calc.glassHeight)}`;
+      `${formatInches(calc.glassWidth)} Ã— ${formatInches(calc.glassHeight)}`;
 
     document.querySelector('#outside-size').textContent =
-      `${formatInches(calc.outsideWidth)} × ${formatInches(calc.outsideHeight)}`;
+      `${formatInches(calc.outsideWidth)} Ã— ${formatInches(calc.outsideHeight)}`;
 
     document.querySelector('#wood-length').textContent =
       formatInches(calc.woodLength);
@@ -980,13 +980,13 @@ if (canvas) {
         <img src="${exportCanvas.toDataURL('image/png')}">
         <h2>Bring this sheet to the shop</h2>
         <p>
-          Picture: ${state.width} × ${state.height} in<br>
-          Glass: ${formatInches(calc.glassWidth)} × ${formatInches(calc.glassHeight)}<br>
-          Outside: ${formatInches(calc.outsideWidth)} × ${formatInches(calc.outsideHeight)}<br>
+          Picture: ${state.width} Ã— ${state.height} in<br>
+          Glass: ${formatInches(calc.glassWidth)} Ã— ${formatInches(calc.glassHeight)}<br>
+          Outside: ${formatInches(calc.outsideWidth)} Ã— ${formatInches(calc.outsideHeight)}<br>
           Frame wood: ${formatInches(calc.woodLength)}
         </p>
-        <p>2232 Bardstown Road, Louisville, KY 40205 · (502) 454-0123</p>
-        <p>Tuesday–Thursday 10:00 am–5:30 pm · Friday 10:00 am–3:00 pm · Saturday 10:00 am–2:00 pm</p>
+        <p>2232 Bardstown Road, Louisville, KY 40205 Â· (502) 454-0123</p>
+        <p>Tuesdayâ€“Thursday 10:00 amâ€“5:30 pm Â· Friday 10:00 amâ€“3:00 pm Â· Saturday 10:00 amâ€“2:00 pm</p>
         <script>window.onload=()=>window.print()<\/script>
       `);
 
@@ -1119,7 +1119,7 @@ if (page === 'designs') {
           await saveDesign({
             ...item,
             id: crypto.randomUUID(),
-            name: (item.name + ' — Copy').slice(0, 80),
+            name: (item.name + ' â€” Copy').slice(0, 80),
             updated: Date.now()
           });
 
@@ -1277,9 +1277,10 @@ function showUpdate() {
 
   const bar = document.createElement('div');
   bar.className = 'update-bar';
-  bar.innerHTML = 'New version ready – <button>Refresh</button>';
+  bar.innerHTML = 'New version ready â€“ <button>Refresh</button>';
 
   bar.querySelector('button').onclick = () => location.reload();
 
   document.body.append(bar);
 }
+
