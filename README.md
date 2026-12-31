@@ -16,9 +16,9 @@ The project intentionally runs through Vite rather than opening `index.html` dir
 
 ## Build and tests
 
-- `npm test` — runs 13 unit tests.
+- `npm test` — runs 20 unit tests (3 test files).
 - `npm run build` — builds all six HTML entry points.
-- GitHub Actions runs tests and the production build on each push and pull request.
+- GitHub Actions runs tests and the production build on pushes to the main branch and supports manual workflow dispatch.
 
 ## Pages
 
@@ -53,7 +53,7 @@ Hours are stored in `src/hours/shopHours.js` and evaluated with `Intl.DateTimeFo
 - **URLSearchParams:** encodes design choices in a shareable URL. Invalid values must be validated before they reach controls or calculations.
 - **Service worker:** caches the app shell and same-origin requests so key pages can reopen offline after a first online visit. A cache version is important so old files can be replaced.
 - **Vitest:** runs small repeatable checks against calculation, time and URL logic. Pure functions are easier to test than logic embedded in event handlers.
-- **GitHub Actions:** runs the test and build commands after pushes and pull requests. This makes regressions visible before a release.
+- **GitHub Actions:** runs the test and build commands on pushes to main and can also be started manually. This makes regressions visible before deployment.
 
 A difficult issue addressed in this implementation was the mismatch between a browser's local clock and Louisville shop time. The status function now formats the supplied date in the shop's IANA time zone rather than manually adding or subtracting hours.
 
@@ -70,7 +70,7 @@ A difficult issue addressed in this implementation was the mismatch between a br
 9. No live opening status → added a Louisville-time open/closed status.
 10. Empty area/no map → added address-led directions and a Google Maps link; parking remains `[Confirm with client]`.
 11. Stale footer year → year is generated from the current browser date.
-12. Generic SEO → unique titles and descriptions, Open Graph metadata, LocalBusiness structured data, sitemap and robots files are included. The final canonical URLs and sitemap host must be set after the real deployment URL is confirmed.
+12. Generic SEO → unique titles and descriptions, Open Graph metadata, LocalBusiness structured data, canonical URLs, sitemap and robots files are configured for the published GitHub Pages address.
 
 ## Photography and client-confirmation items
 
@@ -78,9 +78,15 @@ Nine local WebP photographs already present in the supplied ZIP have been rename
 
 See `CREDITS.md`: the supplied ZIP did not include the photographers' names or exact Unsplash/Pexels source-page URLs for these nine files. Those credits are explicitly marked for confirmation rather than invented. Verify the original source pages before final public hand-in, as required by the brief.
 
-## Deployment and evidence still requiring the real live URL
+## Deployment and evidence
 
-The provided project brief does not specify the GitHub repository name or live deployment URL. Replace `[LIVE_SITE_URL]` in `public/robots.txt`, `public/sitemap.xml` and each HTML canonical link after the deployment address is known. Then capture the four before and four after screenshots, desktop/mobile Lighthouse reports, W3C validator screenshot, GitHub Actions red/green evidence and the 3–4 minute feature recording on the live site. Do not claim these checks passed until the published site has actually been tested.
+The configured GitHub Pages website is:
+
+https://saharrezahi34-lab.github.io/franklin-custom-frames/
+
+The robots file and sitemap use this GitHub Pages address. The sitemap lists the five main content pages, and their canonical and Open Graph URLs use the corresponding published addresses. GitHub Actions installs dependencies, runs tests, builds the production site and deploys the `dist` output after a push to `main`. The Netlify configuration is present, but its Git connection has not yet been verified.
+
+The local test suite and production build have passed: 20 tests across 3 test files. Final hand-in evidence still needs verification against the published website: four before and four after screenshots, desktop and mobile Lighthouse results, a W3C validator screenshot, GitHub Actions success evidence and a 3–4 minute recording demonstrating the required features. Do not treat these remaining evidence items as completed until they have been captured and checked.
 
 ## Accessibility and responsive behavior
 

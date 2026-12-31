@@ -1,9 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace the base URL with the confirmed live GitHub Pages / deployment URL before publishing. -->
-  <url><loc>[LIVE_SITE_URL]/</loc></url>
-  <url><loc>[LIVE_SITE_URL]/designer.html</loc></url>
-  <url><loc>[LIVE_SITE_URL]/designs.html</loc></url>
-  <url><loc>[LIVE_SITE_URL]/services.html</loc></url>
-  <url><loc>[LIVE_SITE_URL]/visit.html</loc></url>
+  <url><loc>https://saharrezahi34-lab.github.io/franklin-custom-frames/</loc></url>
+  <url><loc>https://saharrezahi34-lab.github.io/franklin-custom-frames/designer.html</loc></url>
+  <url><loc>https://saharrezahi34-lab.github.io/franklin-custom-frames/designs.html</loc></url>
+  <url><loc>https://saharrezahi34-lab.github.io/franklin-custom-frames/services.html</loc></url>
+  <url><loc>https://saharrezahi34-lab.github.io/franklin-custom-frames/visit.html</loc></url>
 </urlset>
