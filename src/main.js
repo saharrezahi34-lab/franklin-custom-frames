@@ -68,7 +68,7 @@ const footer = () => `
   </div>
   <div class="footer-bottom">
     <span>© <span id="year"></span> Franklin Custom Frames · Louisville, Kentucky</span>
-    <span>${footerNote}</span>
+    <span>Concept design prepared by Pooya Ai Agency. Not the official Franklin Custom Frames website.</span>
   </div>
 </footer>`;
 
