@@ -19,7 +19,7 @@ const nav = [
 ];
 
 const footerNote =
-  'Concept design prepared by Pooya Ai Agency. Not the official American Canoe Adventures website.';
+  'Concept design prepared by Pooya Ai Agency. Not the official Franklin Custom Frames website.';
 
 const header = () => `
 <header class="site-header">
@@ -68,7 +68,7 @@ const footer = () => `
   </div>
   <div class="footer-bottom">
     <span>Â© <span id="year"></span> Franklin Custom Frames Â· Louisville, Kentucky</span>
-    <span>Concept design prepared by Pooya Ai Agency. Not the official American Canoe Adventures website.</span>
+    <span>Concept design prepared by Pooya Ai Agency. Not the official Franklin Custom Frames website.</span>
   </div>
 </footer>`;
 
