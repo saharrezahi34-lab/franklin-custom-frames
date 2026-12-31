@@ -1,4 +1,4 @@
-﻿
+
 import './styles.css';
 
 import { calculateFrameSize, formatInches } from './calculations/frameCalculations.js';
@@ -19,7 +19,7 @@ const nav = [
 ];
 
 const footerNote =
-  'Concept design prepared by Pooya Ai Agency. Not the official Franklin Custom Frames website.';
+  'Concept design prepared by Pooya Ai Agency. Not the official American Canoe Adventures website.';
 
 const header = () => `
 <header class="site-header">
@@ -68,7 +68,7 @@ const footer = () => `
   </div>
   <div class="footer-bottom">
     <span>Â© <span id="year"></span> Franklin Custom Frames Â· Louisville, Kentucky</span>
-    <span>Concept design prepared by Pooya Ai Agency. Not the official Franklin Custom Frames website.</span>
+    <span>Concept design prepared by Pooya Ai Agency. Not the official American Canoe Adventures website.</span>
   </div>
 </footer>`;
 
@@ -405,6 +405,7 @@ const pages = {
   </div>
 </section>`
 };
+
 
 document.querySelector('#app').innerHTML =
   header() + `<main id="main">${(pages[page] || pages['not-found'])()}</main>` + footer();
@@ -1283,4 +1284,3 @@ function showUpdate() {
 
   document.body.append(bar);
 }
-
