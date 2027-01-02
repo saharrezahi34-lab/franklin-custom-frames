@@ -78,6 +78,20 @@ Nine local WebP photographs already present in the supplied ZIP have been rename
 
 See `CREDITS.md`: the supplied ZIP did not include the photographers' names or exact Unsplash/Pexels source-page URLs for these nine files. Those credits are explicitly marked for confirmation rather than invented. Verify the original source pages before final public hand-in, as required by the brief.
 
+## HTML validation
+
+The W3C validation website was unavailable, so the free `html-validate` tool was used as an alternative for checking and fixing HTML validation issues.
+
+The following commands were used:
+
+- `npx html-validate "*.html"` — checks HTML files and reports validation errors.
+- `npx html-validate --fix "*.html"` — automatically fixes supported validation issues.
+- `npx html-validate "*.html"` — runs validation again after the fixes.
+
+The initial validation reported seven errors across the six HTML files. The automatic fix command was then executed, and the final validation completed without reporting any errors.
+
+Before-and-after validation screenshots are stored in the `W3C` folder.
+
 ## Deployment and evidence
 
 The configured GitHub Pages website is:
@@ -86,7 +100,11 @@ https://saharrezahi34-lab.github.io/franklin-custom-frames/
 
 The robots file and sitemap use this GitHub Pages address. The sitemap lists the five main content pages, and their canonical and Open Graph URLs use the corresponding published addresses. GitHub Actions installs dependencies, runs tests, builds the production site and deploys the `dist` output after a push to `main`. The Netlify configuration is present, but its Git connection has not yet been verified.
 
-The local test suite and production build have passed: 20 tests across 3 test files. Final hand-in evidence still needs verification against the published website: four before and four after screenshots, desktop and mobile Lighthouse results, a W3C validator screenshot, GitHub Actions success evidence and a 3–4 minute recording demonstrating the required features. Do not treat these remaining evidence items as completed until they have been captured and checked.
+The local test suite and production build have passed: 20 tests across 3 test files.
+
+Final hand-in evidence still needs verification against the published website: four before and four after screenshots, desktop and mobile Lighthouse results, HTML validation screenshots, GitHub Actions success evidence and a 3–4 minute recording demonstrating the required features. Do not treat these remaining evidence items as completed until they have been captured and checked.
+
+The HTML validation screenshots document the initial seven errors and the final validation result after automatic fixes.
 
 ## Accessibility and responsive behavior
 
