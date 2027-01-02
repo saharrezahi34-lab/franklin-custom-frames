@@ -1,12 +1,14 @@
-# Final evidence capture checklist
+# Evidence capture checklist
 
-Capture these from the final deployed URL; do not use mock screenshots:
+The old After and Lighthouse captures and the previous short recording were removed because they did not represent the updated build.
 
-- Before: Home desktop and mobile; Frame Designer desktop and mobile.
-- After: Home desktop and mobile; Frame Designer desktop and mobile.
-- Lighthouse desktop and mobile reports.
-- W3C HTML validator screenshot for the live Home page.
-- GitHub Actions intentional failing test (red) and repaired passing test (green).
-- 3–4 minute screen recording demonstrating every feature in brief section 6.
+Capture new evidence only after dependencies install and the updated app is running:
 
-These require the actual deployment URL and a real browser/device test, so no fabricated evidence is included.
+- Home desktop and mobile screenshots.
+- Frame Designer desktop and mobile screenshots.
+- Fresh Lighthouse desktop and mobile reports for Home and Frame Designer.
+- W3C HTML validator result for the live Home page.
+- Actual red failing test and green passing GitHub Actions screenshots.
+- A 3–4 minute screen recording showing photo upload, changing options while the preview remains visible, Undo restoring the visible form and image, saving a design, and offline behavior.
+
+Do not use mock screenshots or fabricated test states.

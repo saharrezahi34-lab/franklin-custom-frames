@@ -36,7 +36,7 @@ const header = () => `
       `<a href="${url}" ${page === id ? 'aria-current="page"' : ''}>${name}</a>`
     ).join('')}
     <span class="header-status" id="header-status">Shop hours</span>
-    <a class="nav-cta" href="designer.html">Design your frame ↕</a>
+    <a class="nav-cta" href="designer.html">Design your frame ↗</a>
   </nav>
 </header>`;
 
@@ -88,7 +88,7 @@ const pages = {
     <h1>Give the things you love <em>a place to belong.</em></h1>
     <p>Custom framing, thoughtful details and personal service. Work directly with Frank and Kathy to find the right frame for what matters to you.</p>
     <div class="hero-actions">
-      <a class="button button-gold" href="designer.html">Explore the frame designer ↕</a>
+      <a class="button button-gold" href="designer.html">Explore the frame designer ↗</a>
       <a class="text-link light-link" href="services.html">Discover what we frame</a>
     </div>
     <div class="hero-note">
@@ -99,7 +99,7 @@ const pages = {
   <div class="hero-art">
     <canvas id="home-frame-canvas" aria-label="Interactive example of a framed artwork"></canvas>
     <div class="hero-art-shade"></div>
-    <div class="hero-art-caption">THE ART OF KEEPING<br><b>WHAT MATTERS.</b></div>
+    <div class="hero-art-caption">THE ART OF KEEPING</div>
     <div class="home-frame-controls" aria-label="Choose a frame finish">
       <button type="button" data-home-frame="walnut" class="is-selected" aria-pressed="true">Walnut</button>
       <button type="button" data-home-frame="antique-gold" aria-pressed="false">Gold</button>
@@ -173,7 +173,7 @@ const pages = {
   <span class="eyebrow">YOUR IDEA, YOUR FRAME</span>
   <h2>Ready to see the <em>possibilities?</em></h2>
   <p>Start exploring frame combinations, then bring your piece to the shop for personal guidance.</p>
-  <a class="button button-dark" href="designer.html">Open the frame designer ↕</a>
+  <a class="button button-dark" href="designer.html">Open the frame designer ↗</a>
 </section>`,
 
   designer: () => `
@@ -289,7 +289,7 @@ const pages = {
 <section class="section-pad saved-section">
   <div class="section-heading">
     <div><span class="eyebrow">YOUR COLLECTION</span><h2>Ideas worth <em>returning to.</em></h2></div>
-    <a class="button button-dark" href="designer.html">Create a design ↕</a>
+    <a class="button button-dark" href="designer.html">Create a design ↗</a>
   </div>
   <div id="saved-designs" class="saved-grid"><p>Loading your saved designs…</p></div>
 </section>`,
@@ -309,6 +309,11 @@ const pages = {
     <article><span class="service-number">04</span><div class="service-art"><img src="./assets/images/medal-shadowbox-inspiration.webp" alt="Military medals arranged in a framed shadow box"><span>INSPIRATION · NOT CLIENT WORK</span></div><h3>Shadow boxes</h3><p>Display baby clothes, military and police medals, and sports memorabilia.</p></article>
     <article><span class="service-number">05</span><div class="service-art"><img src="./assets/images/framing-workshop-inspiration.webp" alt="A craftsperson carefully preparing a custom frame in a workshop"><span>WORKSHOP INSPIRATION · NOT FRANKLIN</span></div><h3>Unusual projects</h3><p>Distinctive past project types include car axles and helicopter props.</p></article>
     <article><span class="service-number">06</span><div class="service-art"><img src="./assets/images/ornate-gold-frame-detail.webp" alt="Close detail of an ornate gold decorative frame"><span>FRAME DETAIL · INSPIRATION</span></div><h3>Mirrors</h3><p>Custom mirror framing for personal and commercial accounts.</p></article>
+    <article><span class="service-number">07</span><div class="service-art"><img src="./assets/images/framing-workshop-inspiration.webp" alt="Workshop tools and a custom wood frame"><span>UNUSUAL OBJECT · INSPIRATION</span></div><h3>Car axles</h3><p>Oversized automotive keepsakes can be presented as a custom display piece.</p></article>
+    <article><span class="service-number">08</span><div class="service-art"><img src="./assets/images/framing-workshop-inspiration.webp" alt="Workshop inspiration for a custom helicopter propeller display"><span>UNUSUAL OBJECT · INSPIRATION</span></div><h3>Helicopter props</h3><p>Distinctive aviation memorabilia deserves a purpose-built display.</p></article>
+    <article><span class="service-number">09</span><div class="service-art"><img src="./assets/images/framed-heirloom-embroidery.webp" alt="Textile keepsake displayed in a frame"><span>HEIRLOOM INSPIRATION</span></div><h3>Baby clothes</h3><p>Preserve a meaningful first outfit or other small clothing keepsakes.</p></article>
+    <article><span class="service-number">10</span><div class="service-art"><img src="./assets/images/medal-shadowbox-inspiration.webp" alt="Medals arranged in a shadow box"><span>SHADOW BOX INSPIRATION</span></div><h3>Medals</h3><p>Display military, service and personal achievement medals with care.</p></article>
+    <article><span class="service-number">11</span><div class="service-art"><img src="./assets/images/medal-shadowbox-inspiration.webp" alt="Sports memorabilia arranged for a framed display"><span>SPORTS MEMORABILIA INSPIRATION</span></div><h3>Sports memorabilia</h3><p>Give keepsakes from teams, games and sporting milestones a dedicated display.</p></article>
   </div>
 
   <div class="service-list">
@@ -356,7 +361,7 @@ const pages = {
     <h2>We'd love to <em>see you.</em></h2>
     <p>2232 Bardstown Road<br>Louisville, KY 40205</p>
     <a class="phone-link" href="tel:+15024540123">(502) 454-0123</a>
-    <a class="button button-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Get directions ↕</a>
+    <a class="button button-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Get directions ↗</a>
   </div>
 
   <div class="hours-panel">
@@ -380,7 +385,7 @@ const pages = {
     <span class="eyebrow">FIND YOUR WAY</span>
     <h2>Visit us on <em>Bardstown Road.</em></h2>
     <p>2232 Bardstown Road, Louisville, KY 40205</p>
-    <a class="under-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Open directions in Google Maps ↕</a>
+    <a class="under-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=2232+Bardstown+Road+Louisville+KY+40205">Open directions in Google Maps ↗</a>
   </div>
   <div class="map-panel">
     <iframe title="Map showing 2232 Bardstown Road, Louisville, Kentucky" loading="lazy" src="https://www.google.com/maps?q=2232+Bardstown+Road+Louisville+KY+40205&output=embed"></iframe>
@@ -497,7 +502,7 @@ let state = {
   height: 20,
   frame: 'walnut',
   frameColor: '#6B4226',
-  frameWidth: 1.25,
+  frameWidth: 0.75,
   frameEdge: '#A77A50',
   mat: 'single',
   matWidth: 2.5,
@@ -554,6 +559,22 @@ function draw() {
     const message = document.querySelector('#designer-message');
     if (message) message.textContent = error.message || 'Unable to update the preview.';
   }
+}
+
+function syncControlsFromState() {
+  const values = {
+    '#photo-width': state.width,
+    '#photo-height': state.height,
+    '#frame-choice': state.frame,
+    '#mat-choice': state.mat,
+    '#mat-width': state.matWidth,
+    '#mat-color': state.matColor,
+    '#wall-choice': state.wall
+  };
+  Object.entries(values).forEach(([selector, value]) => {
+    const control = document.querySelector(selector);
+    if (control) control.value = value;
+  });
 }
 
 function change(patch) {
@@ -757,6 +778,7 @@ if (canvas) {
 
     future.push(snapshot());
     state = history.pop();
+    syncControlsFromState();
     draw();
   };
 
@@ -765,6 +787,7 @@ if (canvas) {
 
     history.push(snapshot());
     state = future.pop();
+    syncControlsFromState();
     draw();
   };
 
